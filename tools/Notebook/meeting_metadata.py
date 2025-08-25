@@ -22,7 +22,12 @@ def get_meeting_details(meetingId: str):
     import json
 
     # Define credentials and target user within the function
-  
+    CLIENT_ID=os.getenv("CLIENT_ID") # client ID
+    TENANT_ID=os.getenv("TENANT_ID") # tenant ID
+    CLIENT_SECRET=os.getenv("CLIENT_SECRET") # client secret
+    TARGET_USER=os.getenv("TARGET_USER") # user email or ID
+    
+
     try:
 
 
