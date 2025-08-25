@@ -22,11 +22,7 @@ def get_meeting_details(meetingId: str):
     import json
 
     # Define credentials and target user within the function
-    CLIENT_ID='1016e5ff-a0a8-46ef-bf04-1b615192f9f7' # client ID
-    TENANT_ID="577004e9-01ac-4b21-88a3-10d7c7a39493" # tenant ID
-    CLIENT_SECRET="mTr8Q~VZpiXxMkm8BtV38gyUmpw0Y7iY4oWk3c_8" # client secret
-    TARGET_USER="executive.assistant@menadevs.io" # the target user's email
-
+  
     try:
 
 
