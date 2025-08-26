@@ -5,13 +5,13 @@ from dotenv import load_dotenv
 load_dotenv()  
 def get_account():
     credentials = (
-        os.getenv("O365_CLIENT_ID"),
-        os.getenv("O365_CLIENT_SECRET")
+        os.getenv("CLIENT_ID"),
+        os.getenv("CLIENT_SECRET")
     )
 
-    tenant_id = os.getenv("O365_TENANT_ID")
+    tenant_id = os.getenv("TENANT_ID")
 
-    token_backend = FileSystemTokenBackend(token_path='.', token_filename='o365_token.txt')
+    token_backend = FileSystemTokenBackend(token_path='.', token_filename='../../o365_token.txt')
     account = Account(
         credentials,
         tenant_id=tenant_id,

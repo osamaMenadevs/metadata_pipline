@@ -1,0 +1,121 @@
+{
+    "expiry": 1756288862.821964,
+    "data": {
+        "64788e666eb56313aa7ebac1": {
+            "id": "64788e666eb56313aa7ebac1",
+            "name": "Chat GPT 3.5",
+            "description": "Extracts the main points from a larger body of text, producing a concise summary without losing the primary message.",
+            "supplier": {
+                "id": 1766,
+                "name": "Microsoft",
+                "code": "azure"
+            },
+            "version": "gpt-3.5-turbo",
+            "license": null,
+            "privacy": {
+                "_value_": "Private",
+                "_name_": "PRIVATE",
+                "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x0000016A66D6FEC0>, '__module__': 'aixplain.enums.privacy', '_new_member_': <built-in method __new__ of type object at 0x00007FFFAB330E30>, '_use_args_': False, '_member_names_': ['PUBLIC', 'PRIVATE', 'RESTRICTED'], '_member_map_': {'PUBLIC': <Privacy.PUBLIC: 'Public'>, 'PRIVATE': <Privacy.PRIVATE: 'Private'>, 'RESTRICTED': <Privacy.RESTRICTED: 'Restricted'>}, '_value2member_map_': {'Public': <Privacy.PUBLIC: 'Public'>, 'Private': <Privacy.PRIVATE: 'Private'>, 'Restricted': <Privacy.RESTRICTED: 'Restricted'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'PUBLIC': <Privacy.PUBLIC: 'Public'>, 'PRIVATE': <Privacy.PRIVATE: 'Private'>, 'RESTRICTED': <Privacy.RESTRICTED: 'Restricted'>, '__new__': <function Enum.__new__ at 0x0000016A66D6FD80>}",
+                "_sort_order_": 1
+            },
+            "cost": {
+                "price": 5e-07,
+                "unitType": "CHAR",
+                "unitTypeScale": null
+            },
+            "api_key": "f9dfa408668e6e70e7f732e56b389b5e5df199b1697db31a3c1168f6d38c4011",
+            "additional_info": {
+                "code": "",
+                "parameters": {
+                    "language": [
+                        "en"
+                    ]
+                },
+                "inputs": [],
+                "temperature": null,
+                "attributes": null
+            },
+            "url": "https://models.aixplain.com/api/v1/execute",
+            "backend_url": "https://platform-api.aixplain.com",
+            "function": "text-summarization",
+            "is_subscribed": false,
+            "created_at": "2024-11-19 14:40:16.496000+00:00",
+            "input_params": {
+                "text": {
+                    "name": "Text",
+                    "code": "text",
+                    "required": true,
+                    "isFixed": false,
+                    "dataType": "text",
+                    "dataSubType": "text",
+                    "multipleValues": false,
+                    "defaultValues": []
+                },
+                "language": {
+                    "name": "Language",
+                    "code": "language",
+                    "required": true,
+                    "isFixed": true,
+                    "dataType": "label",
+                    "dataSubType": "label",
+                    "multipleValues": false,
+                    "defaultValues": []
+                },
+                "script": {
+                    "name": "Script",
+                    "code": "script",
+                    "required": false,
+                    "isFixed": true,
+                    "dataType": "label",
+                    "dataSubType": "label",
+                    "multipleValues": false,
+                    "defaultValues": []
+                },
+                "dialect": {
+                    "name": "Dialect",
+                    "code": "dialect",
+                    "required": false,
+                    "isFixed": true,
+                    "dataType": "label",
+                    "dataSubType": "label",
+                    "multipleValues": false,
+                    "defaultValues": []
+                }
+            },
+            "output_params": {
+                "data": {
+                    "name": "Text",
+                    "code": "data",
+                    "defaultValue": [],
+                    "dataType": "text"
+                }
+            },
+            "model_params": {
+                "text": {
+                    "required": true,
+                    "value": null
+                },
+                "language": {
+                    "required": true,
+                    "value": null
+                },
+                "script": {
+                    "required": false,
+                    "value": null
+                },
+                "dialect": {
+                    "required": false,
+                    "value": null
+                }
+            },
+            "supports_streaming": null,
+            "function_type": {
+                "_value_": "ai",
+                "_name_": "AI",
+                "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x0000016A66D6FEC0>, '__module__': 'aixplain.enums.function_type', '_new_member_': <built-in method __new__ of type object at 0x00007FFFAB330E30>, '_use_args_': False, '_member_names_': ['AI', 'SEGMENTOR', 'RECONSTRUCTOR', 'UTILITY', 'METRIC', 'SEARCH', 'INTEGRATION', 'CONNECTION', 'MCP_CONNECTION', 'MCPSERVER'], '_member_map_': {'AI': <FunctionType.AI: 'ai'>, 'SEGMENTOR': <FunctionType.SEGMENTOR: 'segmentor'>, 'RECONSTRUCTOR': <FunctionType.RECONSTRUCTOR: 'reconstructor'>, 'UTILITY': <FunctionType.UTILITY: 'utility'>, 'METRIC': <FunctionType.METRIC: 'metric'>, 'SEARCH': <FunctionType.SEARCH: 'search'>, 'INTEGRATION': <FunctionType.INTEGRATION: 'connector'>, 'CONNECTION': <FunctionType.CONNECTION: 'connection'>, 'MCP_CONNECTION': <FunctionType.MCP_CONNECTION: 'mcpconnection'>, 'MCPSERVER': <FunctionType.MCPSERVER: 'mcpserver'>}, '_value2member_map_': {'ai': <FunctionType.AI: 'ai'>, 'segmentor': <FunctionType.SEGMENTOR: 'segmentor'>, 'reconstructor': <FunctionType.RECONSTRUCTOR: 'reconstructor'>, 'utility': <FunctionType.UTILITY: 'utility'>, 'metric': <FunctionType.METRIC: 'metric'>, 'search': <FunctionType.SEARCH: 'search'>, 'connector': <FunctionType.INTEGRATION: 'connector'>, 'connection': <FunctionType.CONNECTION: 'connection'>, 'mcpconnection': <FunctionType.MCP_CONNECTION: 'mcpconnection'>, 'mcpserver': <FunctionType.MCPSERVER: 'mcpserver'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'AI': <FunctionType.AI: 'ai'>, 'SEGMENTOR': <FunctionType.SEGMENTOR: 'segmentor'>, 'RECONSTRUCTOR': <FunctionType.RECONSTRUCTOR: 'reconstructor'>, 'UTILITY': <FunctionType.UTILITY: 'utility'>, 'METRIC': <FunctionType.METRIC: 'metric'>, 'SEARCH': <FunctionType.SEARCH: 'search'>, 'INTEGRATION': <FunctionType.INTEGRATION: 'connector'>, 'CONNECTION': <FunctionType.CONNECTION: 'connection'>, 'MCP_CONNECTION': <FunctionType.MCP_CONNECTION: 'mcpconnection'>, 'MCPSERVER': <FunctionType.MCPSERVER: 'mcpserver'>, '__new__': <function Enum.__new__ at 0x0000016A66D6FD80>}",
+                "_sort_order_": 0
+            },
+            "status": "onboarded"
+        }
+    }
+}

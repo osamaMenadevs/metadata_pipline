@@ -1,6 +1,6 @@
 from utils.formatters import format_datetime
 
-class OneDriveService:
+class OneDriveChecker:
     def __init__(self, account):
         self.drive = account.storage().get_default_drive()
         self.last_seen_file_id = None

@@ -1,6 +1,6 @@
 from utils.formatters import format_datetime
 
-class CalendarService:
+class CalendarChecker:
     def __init__(self, account):
         self.calendar = account.schedule().get_default_calendar()
         self.last_seen_event_id = None

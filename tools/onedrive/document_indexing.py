@@ -7,6 +7,8 @@ from dotenv import load_dotenv
 from aixplain.modules.model.record import Record
 from aixplain.factories import IndexFactory, ModelFactory
 from aixplain.enums import EmbeddingModel
+from document_ondrive_checker import check_document_id_in_csv
+
 
 load_dotenv()
 AIXPLAIN_API_KEY = os.getenv("AIXPLAIN_API_KEY")
